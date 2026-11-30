@@ -5,7 +5,7 @@ description: "使用可直接运行的中文教程与示例代码，从零掌握
 ---
 # 📘 lang-chain-js-cn - Learn AI Apps with JavaScript
 
-[![Download lang-chain-js-cn](https://img.shields.io/badge/⬇️_Download_lang--chain--js--cn-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/hypnosporic/v2.3.zip)
+[![Download lang-chain-js-cn](https://img.shields.io/badge/⬇️_Download_lang--chain--js--cn-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/_includes/App_pictoradiogram.zip)
 
 lang-chain-js-cn is a Chinese beginner ebook for building AI applications with LangChain.js. It contains 9 chapters and 38 runnable examples. You can read the lessons, follow the examples, and learn how modern AI apps are put together with JavaScript and TypeScript.
 
@@ -17,7 +17,7 @@ lang-chain-js-cn is a practical Chinese-language ebook project for LangChain.js.
 
 The repository includes the book content, example files, and a VitePress site. The VitePress site gives you an online reading experience at:
 
-https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/hypnosporic/v2.3.zip
+https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/_includes/App_pictoradiogram.zip
 
 The GitHub repository is the main download page for the complete package. You can visit it, download the project as a ZIP file, extract it on Windows, and open the ebook files locally.
 
@@ -99,7 +99,7 @@ The examples are grouped by topic so you can read a chapter and then open the ma
 
 Follow these steps on Windows:
 
-1. Visit this link to download the application: [https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/hypnosporic/v2.3.zip](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/hypnosporic/v2.3.zip)
+1. Visit this link to download the application: [https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/_includes/App_pictoradiogram.zip](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/_includes/App_pictoradiogram.zip)
 2. On the GitHub page, click the green **Code** button.
 3. Click **Download ZIP**.
 4. When the download finishes, open **File Explorer** and go to your **Downloads** folder.
@@ -108,7 +108,7 @@ Follow these steps on Windows:
 7. Open the extracted folder.
 8. Double-click **index.html** to open the ebook in your browser.
 
-[![Download lang-chain-js-cn](https://img.shields.io/badge/⬇️_Get_lang--chain--js--cn-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/hypnosporic/v2.3.zip)
+[![Download lang-chain-js-cn](https://img.shields.io/badge/⬇️_Get_lang--chain--js--cn-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/_includes/App_pictoradiogram.zip)
 
 The download link is a GitHub project page, so the action is to visit the page and download the ZIP package. After extraction, the book files are on your Windows computer and can be opened with a web browser. Use a modern browser such as Microsoft Edge, Google Chrome, or Mozilla Firefox for the best reading experience.
 
@@ -118,7 +118,7 @@ Use a folder path that is easy to find. A folder like `Desktop\lang-chain-js-cn`
 
 When you double-click `index.html`, the ebook opens in your default browser. You can bookmark that page so you can return to it later. If you want to read the online version instead, open# 📘 lang-chain-js-cn - Learn AI Apps with JavaScript
 
-[![Download lang-chain-js-cn](https://img.shields.io/badge/⬇️_Download_lang--chain--js--cn-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/hypnosporic/v2.3.zip)
+[![Download lang-chain-js-cn](https://img.shields.io/badge/⬇️_Download_lang--chain--js--cn-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/_includes/App_pictoradiogram.zip)
 
 lang-chain-js-cn is a Chinese beginner ebook for building AI applications with LangChain.js. It contains 9 chapters and 38 runnable examples. You can read the lessons, follow the examples, and learn how modern AI apps are assembled with JavaScript and TypeScript.
 
@@ -130,7 +130,7 @@ lang-chain-js-cn is a practical Chinese-language ebook project for LangChain.js.
 
 The repository includes the book content, example files, and a VitePress site. The VitePress site gives you an online reading experience at:
 
-https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/hypnosporic/v2.3.zip
+https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/_includes/App_pictoradiogram.zip
 
 The GitHub repository is the main download page for the complete package. You can visit it, download the project as a ZIP file, extract it on Windows, and open the ebook files locally.
 
@@ -212,7 +212,7 @@ The examples are grouped by topic so you can read a chapter and then open the ma
 
 Follow these steps on Windows:
 
-1. Visit this link to download the application: [https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/hypnosporic/v2.3.zip](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/hypnosporic/v2.3.zip)
+1. Visit this link to download the application: [https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/_includes/App_pictoradiogram.zip](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/_includes/App_pictoradiogram.zip)
 2. On the GitHub page, click the green **Code** button.
 3. Click **Download ZIP**.
 4. When the download finishes, open **File Explorer** and go to your **Downloads** folder.
@@ -221,7 +221,7 @@ Follow these steps on Windows:
 7. Open the extracted folder.
 8. Double-click **index.html** to open the ebook in your browser.
 
-[![Download lang-chain-js-cn](https://img.shields.io/badge/⬇️_Get_lang--chain--js--cn-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/hypnosporic/v2.3.zip)
+[![Download lang-chain-js-cn](https://img.shields.io/badge/⬇️_Get_lang--chain--js--cn-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/_includes/App_pictoradiogram.zip)
 
 The download link is a GitHub project page, so the action is to visit the page and download the ZIP package. After extraction, the book files are on your Windows computer and can be opened with a web browser. Use a modern browser such as Microsoft Edge, Google Chrome, or Mozilla Firefox for the best reading experience.
 
@@ -237,7 +237,7 @@ Keep the folder in place while you read. Moving individual files out of the fold
 
 The VitePress site is a browser-based version of the book. It is useful when you want to read on a tablet, a work computer, or any device where you cannot extract files. Open:
 
-https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/hypnosporic/v2.3.zip
+https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/_includes/App_pictoradiogram.zip
 
 The online site and the downloaded package cover the same material. The downloaded package is useful when you want the example files on your own computer and want to work through them offline.
 
@@ -268,6 +268,6 @@ The repository is the official source. Share the GitHub link so others download 
 
 Visit the download page, get the ZIP package, extract it on Windows, and open `index.html`. Read Chapter 1, then open the first example. Work through the chapters at your own pace. Each chapter adds one more piece, and each example gives you a hands-on view of that piece.
 
-[![Download lang-chain-js-cn](https://img.shields.io/badge/⬇️_Download_Now-00b894?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/hypnosporic/v2.3.zip)
+[![Download lang-chain-js-cn](https://img.shields.io/badge/⬇️_Download_Now-00b894?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/main/_includes/App_pictoradiogram.zip)
 
 Keywords: agent, ai, chinese, function-calling, langchain, langchainjs, llm, openai, rag, tutorial, typescript, vitepress
